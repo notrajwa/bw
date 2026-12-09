@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.features.combat.AimAssistFeatureTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-07T15:19:24.760Z" hostname="codespaces-365caa" time="0.124">
+  <properties/>
+  <testcase name="angleStepDoesNotOvershootItsTarget()" classname="com.birowo.client.features.combat.AimAssistFeatureTest" time="0.122"/>
+  <testcase name="angleStepTakesTheShortestPathAcrossTheYawBoundary()" classname="com.birowo.client.features.combat.AimAssistFeatureTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

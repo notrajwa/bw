@@ -1,0 +1,3 @@
+new flags = multiplace a e x100
+ pada auto crystall
+samakan 1:1 sama seperti corz client

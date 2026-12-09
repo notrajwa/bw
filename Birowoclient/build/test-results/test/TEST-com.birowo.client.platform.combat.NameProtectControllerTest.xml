@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.platform.combat.NameProtectControllerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-07T15:19:25.083Z" hostname="codespaces-365caa" time="0.259">
+  <properties/>
+  <testcase name="replacesLocalAndFriendNamesWithoutChangingLargerWords()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.009"/>
+  <testcase name="blankAliasFallsBackToYou()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.001"/>
+  <testcase name="disabledNameProtectLeavesTextUnchanged()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.001"/>
+  <testcase name="recursivelyReplacesTextComponentsWithoutDroppingTheirStyles()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.23"/>
+  <testcase name="masksTextAndStringArgumentsInTranslatableComponents()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.011"/>
+  <testcase name="onlyMasksWholeAsciiNamesAndKeepsCorzFriendNumbers()" classname="com.birowo.client.platform.combat.NameProtectControllerTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

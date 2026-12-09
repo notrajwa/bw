@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.features.render.SusChunkFinderFeatureTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-07T15:19:25.022Z" hostname="codespaces-365caa" time="0.059">
+  <properties/>
+  <testcase name="sensitivityControlsSignalScoreThreshold()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.002"/>
+  <testcase name="usesDistinctColorsForIncreasingEvidence()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <testcase name="signalCountsAreCappedToAvoidOneFeatureDominatingTheScore()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.002"/>
+  <testcase name="clampsSensitivityToSupportedRange()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <testcase name="nearbyAmethystCellsCanJoinOneGeodeAcrossChunkEdges()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.048"/>
+  <testcase name="colorBandsProgressFromGreenToRedAsEvidenceGetsStronger()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <testcase name="amethystLightSignalsCarryMoreWeightThanGrowthSignals()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <testcase name="corzSpecificSignalsHaveBoundedWeights()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <testcase name="aCandidateMustHaveASignalAndReachTheThreshold()" classname="com.birowo.client.features.render.SusChunkFinderFeatureTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

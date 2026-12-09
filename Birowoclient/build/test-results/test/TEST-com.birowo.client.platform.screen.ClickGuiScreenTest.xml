@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.platform.screen.ClickGuiScreenTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-07T15:19:25.350Z" hostname="codespaces-365caa" time="0.021">
+  <properties/>
+  <testcase name="categoryPanelKeepsItsDefaultWidthForShortFeatureNames()" classname="com.birowo.client.platform.screen.ClickGuiScreenTest" time="0.019"/>
+  <testcase name="categoryPanelExpandsToFitLongFeatureNames()" classname="com.birowo.client.platform.screen.ClickGuiScreenTest" time="0.0"/>
+  <testcase name="categoryPanelWidthIsLimitedByTheScreen()" classname="com.birowo.client.platform.screen.ClickGuiScreenTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
